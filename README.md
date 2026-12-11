@@ -42,3 +42,5 @@ python scripts/clean_statbel_data.py
 ## 🔗 Links & Contact
 
 * **Author:** `Natallya KAVAL KOVA` — `https://www.linkedin.com/in/natallya-kaval-kova-56a8ab172/`
+
+**Interactive Dashboard:** [Tableau Public Dashboard](https://public.tableau.com/app/profile/natalya.kovalkova/viz/Belgium_Unwrapped_Capstone/BelgiumUnwrappedDashboard#1)
